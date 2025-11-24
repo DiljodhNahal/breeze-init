@@ -1,0 +1,31 @@
+{
+    "name": "breeze-init",
+    "version": "1.0.0",
+    "description": " Initialize a new Express.js API project in a Breeze!",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "breeze-init": "./bin/breeze-init.js"
+    },
+    "scripts": {
+        "lint": "eslint .",
+        "lint:fix": "eslint . --fix",
+        "format": "prettier --write ."
+    },
+    "keywords": [],
+    "author": "Diljodh Nahal",
+    "license": "ISC",
+    "packageManager": "pnpm@10.17.1",
+    "dependencies": {
+        "chalk": "^5.6.2",
+        "commander": "^14.0.2",
+        "fs-extra": "^11.3.2",
+        "ora": "^9.0.0"
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.39.1",
+        "eslint": "^9.39.1",
+        "globals": "^16.5.0",
+        "prettier": "^3.6.2"
+    }
+}
